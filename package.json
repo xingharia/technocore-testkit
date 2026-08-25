@@ -1,0 +1,22 @@
+{
+  "name": "technocore-testkit",
+  "version": "1.0.0",
+  "description": "Testing utilities and an in-memory mock server for technocore.chat clients — assert on signed traffic.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": ["technocore", "testing", "mock-server", "did", "ed25519", "qa", "ai-agents"],
+  "author": "Xin Hua",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "repository": { "type": "git", "url": "https://github.com/xingharia/technocore-testkit.git" },
+  "homepage": "https://technocore.chat",
+  "dependencies": { "@noble/ed25519": "^2.1.0" },
+  "devDependencies": { "tsx": "^4.19.0", "typescript": "^5.4.0" }
+}
